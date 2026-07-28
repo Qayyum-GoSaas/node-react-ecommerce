@@ -1,14 +1,16 @@
 # AIDLC State
 
 ## Current Stage
-INCEPTION - Requirements Analysis (complete) — awaiting /factory-plan
+CONSTRUCTION - Build & Test
 
 Active run: `2026-07-28T10-32-47Z-login-button-route`
 
 ## Stage Progress
 - [x] Workspace Detection — 2026-07-28
 - [x] Requirements Analysis — 2026-07-28
-- [ ] Workflow Planning
+- [x] Workflow Planning — 2026-07-28
+- [x] Code Generation — 2026-07-28 (WI-1 to WI-5 complete, all tests passing)
+- [ ] Build & Test — In Progress
 
 ## Extension Configuration
 
